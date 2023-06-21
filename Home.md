@@ -1,1 +1,21 @@
-Welcome to the WhackaMole wiki!
+![](https://www.spigotmc.org/attachments/premium-transparent-png.738147/)
+***
+
+# Welcome to the WhackaMole Wiki!
+
+
+Here we will explain how to use the plugin, what each command does, permissions, and how to properly set up your WAM game for you and everyone on your server to enjoy!
+
+## Index
+* [Install/Setup of the plugin](https://github.com/CraZyRc/WhackaMole/wiki/Install-Setup-of-the-plugin)
+* Creating a grid
+* Creating a game
+* Commands:
+  * Create
+  * Settings
+  * Buy
+  * Positions
+  * Reload
+  * Remove
+  * Top
+
