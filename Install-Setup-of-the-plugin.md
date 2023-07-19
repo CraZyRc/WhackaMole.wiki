@@ -117,6 +117,7 @@ This part is divided into two sections.
 
 _**NOTE**: whenever you use permission, make sure to add "Wam." in the front of it (e.g. the name for the Buy command is "Buy", then the permission to give the player is "Wam.Buy")._
 
+***
 
 Welcome to the end of this page.
 If you read this then it means you now know the config file by heart! Congratulations!
