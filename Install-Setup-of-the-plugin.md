@@ -53,3 +53,71 @@ by default, this "WhackaMole your score is:" and _will_ display your current sco
 ***
 
 ### The economy side
+This section is all about the financial situation of your server, what kind of bank system do you use, what is your currency, and how expensive are reset tickets?
+
+`Economy`: this is the first thing to look at when you open your config file. this decides whether you use a vanilla scoreboard value system or if you make use of an economy plugin. you can either write SCOREBOARD or VAULT. no other options are allowed :)
+- SCOREBOARD: this means you use a vanilla scoreboard system to keep track of the balance of players.
+- VAULT: this means you make use of an economy plugin. there are multiple options for economy plugins, make sure your economy plugin uses Vault. Otherwise, the economy plugin won't be compatible with WhackaMole. 
+Not sure whether your economy plugin is compatible? [Here](https://www.spigotmc.org/resources/vault.34315/) is a list of plugins that use Vault.
+
+`Scoreboard Objective`: If you use Vault, then you can ignore this variable. But, if you use a scoreboard system then you need to remove the single quotation marks and write down the name of your scoreboard objective where the points that the player wins when his/her game ends should be added to.
+
+`Singular Currency`/`Plural Currency`: these are where you write down the name of your Currency, this will be used in the messages sent. at the singular, you write down the singular name of the currency (e.g. dollar). In the plural, you write down the plural usage of your currency (e.g. Dollars).
+
+`Currency Symbol`: at this variable you write down which symbol you'd like to use to showcase your currency.
+
+`Ticket Price`: the plugin has a command (/WAM buy) where players (with the right permission) can buy tickets to reset the cooldown timer of a game. with this variable, you decide how much a reset ticket should cost.
+
+
+
+***
+
+### Game options
+this section is about multiple changes you can make to game structures. What sound should be played when hitting/missing a mole? Should the Game Config be a physical file or all in-game?
+
+`Game config`: By default enabled. When you create a game, a bunch of properties will be generated for the game. we call these the Settings.
+The settings are stored in SQLite but can also be generated into a file.
+Now why would it be handy to have the settings as a file? 
+You can change settings in-game with the `/WAM settings` command, but let's say you need to change 5 settings at the same time. Then it is annoying to execute 5 separate commands for this. That's why you can have the settings also in the file. So you can edit the file, then simply reload the plugin (/WAM reload) and all the changed settings in the file will be loaded into the game.
+
+`HitSound`: the sound that should be played when you hit a mole, to see which sounds you can use check [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) website.
+
+`MissedSound`: the sound that should be played when you miss a mole, to see which sounds you can use check [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) website.
+
+`Blocklist`: When you create a game (/WAM create) you need to stand on top of a "grid". This means it takes the block underneath you and takes all the blocks adjacent to the block you're standing on and if the (neighboring) block is within the `Blocklist` list, it'll be seen as a game block and added to the grid.
+So in this list, you can add blocks that the game will accept as game blocks and will use as a block where moles can spawn.
+
+`Max playfield`: as explained in the previous variable. The game works with a "Grid". To prevent accidentally killing the server with a massive grid. We have put a limit on the size of the grid. This means that if there are more blocks connected when making a game then the allowed number of blocks (`Max playfield`). The game won't be created.
+with the `Max playfield` you can decide what the max size of a playfield should be.
+
+`Field extension`: this variable has two options, `width` and `height`.
+If the `width` is 1, then the player has to stand on top of the playfield to be able to play. We found that this can be annoying and so we introduced the `width` marge. By default, this is 1.4, which means that the player can be 1.4 blocks away from the edge of a game field (using absolute coords, if a block is at x1 and z1. The player will be able to stand within the range of x2.4 till x-0.6, and ditto for the z).
+
+The same goes for the `height`. is this is set to 1, then the player has to stand max 1 block above the grid, which is again seen from 0 (so the bottom of the block). If the height is 1 and the player would jump, the player would exit the height marge and thus exit the game. By default, this is set to 2.5, so the player can safely jump and not exit the game (if your players have jump-boost, it is recommended to increase the `height` marge.
+
+
+
+***
+
+### Permission nodes
+This section is about naming the permissions used by the plugin.
+This can be handy when you have plugins that use similar permissions. then you can change the names of these permissions so they won't interfere with other permissions.
+
+This part is divided into two sections.
+`Play`: these are the permissions that regard the actual gameplay. `Use Reset Ticket` is the permission players need to be able to use a reset ticket. `Play` is the permission that allows players to start a game and become a game player. Without this permission, players won't be able to start a game.
+
+`Commands`: These permissions allow the usage of commands.
+`Buy`: Allows players to use the "/WAM buy" command, which allows players to buy reset tickets
+`Settings`: Allows players to use the "/WAM settings" command, which allows players to see the settings of a game and the ability to change them.
+`Reload`: Allows players to use the "/WAM reload" command, which allows players to reload the plugin (handy when you changed something in the config or in a game config file).
+`Create`: Allows players to use the "/WAM create" command, which allows players to create games
+`Remove`: Allows players to use the "/WAM remove" command, which allows players to delete games
+`Positions`: Allows players to use the "/WAM positions" command, which allows players to set three different kinds of positions: 1. the high score hologram, 2. the teleport location for when a game is already active, 3. the streak hologram (these are better explained in the commands page of this wiki).
+`Top`: Allows players to use the "/WAM top" command, which allows players to see the top scores of a game per category
+
+_**NOTE**: whenever you use permission, make sure to add "Wam." in the front of it (e.g. the name for the Buy command is "Buy", then the permission to give the player is "Wam.Buy")._
+
+
+Welcome to the end of this page.
+If you read this then it means you now know the config file by heart! Congratulations!
+Now that you know how the Config file works and have it all set up. It is time to dive into the next step: game creation!
