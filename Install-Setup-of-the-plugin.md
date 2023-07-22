@@ -27,7 +27,7 @@ The config file is set up in different sections which we will explain section by
 ### Notes
 Here you will find two variables. one you can change and one you should never touch.
 
-`Config Version: 1.5`: this is the current version of the config file, please leave this be since we only change this when we make a changement to the config file. When we make a changement to the config file you will receive a message in your console saying your config file is out of date and you should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
+`Config Version: 1.5`: this is the current version of the config file, please leave this be since we only change this when we make a changement to the config file. When we change something in the config file you will receive a message in your console saying your config file is out of date and you should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
 
 
 `Language: en_US`: This is the language selector. this doesn't influence the config file, but it will influence every other message in the plugin, including the game save files. Right now you can choose between 'en_US' (English), 'nl_NL' (Dutch), and 'fr_FR' (French). if you speak another language and you wish to translate the plugin to your language then please let us know! 
