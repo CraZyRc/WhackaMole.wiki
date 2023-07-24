@@ -27,7 +27,7 @@ The config file is set up in different sections which we will explain section by
 ### Notes
 Here you will find two variables. one you can change and one you should never touch.
 
-`Config Version: 1.5`: this is the current version of the config file, please leave this be since we only change this when we make a changement to the config file. When we change something in the config file you will receive a message in your console saying your config file is out of date and you should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
+`Config Version: 1.5`: this is the current version of the config file, please leave this be since we only change this when we make a changement to the config file. When we change something in the config file you will receive a message in your console saying your config file is out of date and you that should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
 
 
 `Language: en_US`: This is the language selector. this doesn't influence the config file, but it will influence every other message in the plugin, including the game save files. Right now you can choose between 'en_US' (English), 'nl_NL' (Dutch), and 'fr_FR' (French). if you speak another language and you wish to translate the plugin to your language then please let us know! 
@@ -38,8 +38,8 @@ Here you will find two variables. one you can change and one you should never to
 
 ### The Written Code
 The written code is about customizable texts.
-This section consists of three changeable variables. The first variable is written in Json.
-In case you don't know how to use Json format, [here is a tutorial](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).
+This section consists of three changeable variables. The first variable is written in JSON.
+In case you don't know how to use JSON format, [here is a tutorial](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).
 
 `Actionbar Message`: This is the message displayed on the action bar (the message bar floating above the experience bar) when you're playing a game.
 by default, this "WhackaMole your score is:" and _will_ display your current score, so keep that in mind when replacing this message.
@@ -60,13 +60,13 @@ This section is all about the financial situation of your server, what kind of b
 - VAULT: this means you make use of an economy plugin. there are multiple options for economy plugins, make sure your economy plugin uses Vault. Otherwise, the economy plugin won't be compatible with WhackaMole. 
 Not sure whether your economy plugin is compatible? [Here](https://www.spigotmc.org/resources/vault.34315/) is a list of plugins that use Vault.
 
-`Scoreboard Objective`: If you use Vault, then you can ignore this variable. But, if you use a scoreboard system then you need to remove the single quotation marks and write down the name of your scoreboard objective where the points that the player wins when his/her game ends should be added to.
+`Scoreboard Objective`: If you use Vault, you can ignore this variable. But, if you use a scoreboard system then you need to remove the single quotation marks and write down the name of your scoreboard objective where the points that the player wins when his/her game ends should be added to.
 
 `Singular Currency`/`Plural Currency`: these are where you write down the name of your Currency, this will be used in the messages sent. at the singular, you write down the singular name of the currency (e.g. dollar). In the plural, you write down the plural usage of your currency (e.g. Dollars).
 
 `Currency Symbol`: at this variable you write down which symbol you'd like to use to showcase your currency.
 
-`Ticket Price`: the plugin has a command (/WAM buy) where players (with the right permission) can buy tickets to reset the cooldown timer of a game. with this variable, you decide how much a reset ticket should cost.
+`Ticket Price`: the plugin has a command (/WAM buy) where players (with the correct permission) can buy tickets to reset the cooldown timer of a game. with this variable, you decide how much a reset ticket should cost.
 
 
 
@@ -91,9 +91,9 @@ So in this list, you can add blocks that the game will accept as game blocks and
 with the `Max playfield` you can decide what the max size of a playfield should be.
 
 `Field extension`: this variable has two options, `width` and `height`.
-If the `width` is 1, then the player has to stand on top of the playfield to be able to play. We found that this can be annoying and so we introduced the `width` marge. By default, this is 1.4, which means that the player can be 1.4 blocks away from the edge of a game field (using absolute coords, if a block is at x1 and z1. The player will be able to stand within the range of x2.4 till x-0.6, and ditto for the z).
+If the `width` is 1, then the player has to stand on top of the playfield to be able to play. We found that this can be annoying and so we introduced the `width` marge. By default, this is 1.4, which means that the player can be 1.4 blocks away from the edge of a game field (using absolute coords, if a block is at x=1 and z=1. The player will be able to stand within the range of x=-0.6 and x=2.4, and ditto for the z).
 
-The same goes for the `height`. is this is set to 1, then the player has to stand max 1 block above the grid, which is again seen from 0 (so the bottom of the block). If the height is 1 and the player would jump, the player would exit the height marge and thus exit the game. By default, this is set to 2.5, so the player can safely jump and not exit the game (if your players have jump-boost, it is recommended to increase the `height` marge.
+The same goes for the `height`. is this is set to 1, then the player has to stand max 1 block above the grid, which is again seen from 0 (so the bottom of the block). If the height is 1 and the player jumps, the player would exit the height marge and thus exit the game. By default, this is set to 2.5, so the player can safely jump and not exit the game (if your players have jump-boost, it is recommended to increase the `height` marge.
 
 
 
@@ -104,16 +104,21 @@ This section is about naming the permissions used by the plugin.
 This can be handy when you have plugins that use similar permissions. then you can change the names of these permissions so they won't interfere with other permissions.
 
 This part is divided into two sections.
-`Play`: these are the permissions that regard the actual gameplay. `Use Reset Ticket` is the permission players need to be able to use a reset ticket. `Play` is the permission that allows players to start a game and become a game player. Without this permission, players won't be able to start a game.
+`Play`: these are the permissions that regard the actual gameplay. 
+ - `Use Reset Ticket` is the permission players need to be able to use a reset ticket. 
+ - `Play` is the permission that allows players to start a game and become a game player. Without this permission, players won't be able to start a game.
 
 `Commands`: These permissions allow the usage of commands.
-`Buy`: Allows players to use the "/WAM buy" command, which allows players to buy reset tickets
-`Settings`: Allows players to use the "/WAM settings" command, which allows players to see the settings of a game and the ability to change them.
-`Reload`: Allows players to use the "/WAM reload" command, which allows players to reload the plugin (handy when you changed something in the config or in a game config file).
-`Create`: Allows players to use the "/WAM create" command, which allows players to create games
-`Remove`: Allows players to use the "/WAM remove" command, which allows players to delete games
-`Positions`: Allows players to use the "/WAM positions" command, which allows players to set three different kinds of positions: 1. the high score hologram, 2. the teleport location for when a game is already active, 3. the streak hologram (these are better explained in the commands page of this wiki).
-`Top`: Allows players to use the "/WAM top" command, which allows players to see the top scores of a game per category
+
+Setting     | Command          | Explaination
+------------|------------------|----
+`Buy`       | `/WAM buy`       | Allows a player to buy reset tickets
+`Settings`  | `/WAM settings`  | Allows a player to see and change the settings of a game
+`Reload`    | `/WAM reload`    | Allows a player to reload the plugin (handy when you changed something in the config or in a game config file).
+`Create`    | `/WAM create`    | Allows a player to create games
+`Remove`    | `/WAM remove`    | Allows a player to remove games
+`Positions` | `/WAM positions` | Allows a player to set three different kinds of positions:<br>1. the high score hologram<br>2. the teleport location for when a game is already active<br>3. the streak hologram<br>(these are better explained in the commands page of this wiki).
+`Top`       | `/WAM top`       | Allows a player to see the top scores of a game per category
 
 _**NOTE**: whenever you use permission, make sure to add "Wam." in the front of it (e.g. the name for the Buy command is "Buy", then the permission to give the player is "Wam.Buy")._
 
