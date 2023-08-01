@@ -1,6 +1,3 @@
-# Creating a new grid
-
-***
 To be able to create a WhackaMole game, you first need to have a grid.
 A grid is a terrain the moles can spawn on created out of blocks stacked aside each other.
 
