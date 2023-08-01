@@ -30,7 +30,7 @@ Every setting has its own meaning. It is important to know what a setting stands
 if the difficulty-scale is 10%, the mole speed will become 10% quicker. will spawn 10% quicker and has a 10% more chance to spawn.
 * `difficulty-increase`: per how many mole hits the difficulty should increase (e.g. when this is 1 and the scale is 10%, every mole hit the game will become 10% harder. If the increase is 2, then every two mole hits the game will become 10% harder).
 * `moleskin`: the skin for the mole, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
-* `jackpothead`: the skin for the jackpot head, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
+* `jackpotskin`: the skin for the jackpot mole, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
 * `cooldown`: the cooldown the player will have after playing a game before being able to play the game again. (written in strings, so `"HH:mm:ss").
 
 ***
