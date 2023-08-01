@@ -1,6 +1,3 @@
-# Creating a game
-
-***
 So you've created a grid and you are ready to create your game.
 
 ## /wam create
