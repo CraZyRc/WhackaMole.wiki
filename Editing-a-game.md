@@ -1,0 +1,2 @@
+after creating a game, you can edit all of the settings offered by the game. also you'll be able to add some extras like a custom teleport location or a streak hologram.
+First, we'll take a look into the settings and what everything means
