@@ -9,7 +9,7 @@ Here we will explain how to use the plugin, what each command does, permissions,
 
 ## Index
 * [Install/Setup of the plugin](https://github.com/CraZyRc/WhackaMole/wiki/Install-Setup-of-the-plugin)
-* Creating a grid
+* [Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-grid)
 * Creating a game
 * Editing the game
 * Commands:
