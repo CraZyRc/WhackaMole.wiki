@@ -12,7 +12,7 @@ Here we will explain how to use the plugin, what each command does, permissions,
 * [Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-grid)
 * [Creating a game](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-game)
 * [Editing the game](https://github.com/CraZyRc/WhackaMole/wiki/Editing-a-game)
-* Extras
-* Commands
+* [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras)
+* [Commands](https://github.com/CraZyRc/WhackaMole/wiki/Commands)
 
 
