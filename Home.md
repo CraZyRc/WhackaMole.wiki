@@ -16,3 +16,7 @@ Here we will explain how to use the plugin, what each command does, permissions,
 * [Commands](https://github.com/CraZyRc/WhackaMole/wiki/Commands)
 
 
+## Issues/Bugs
+If you encounter a bug or problem. Please let us know.
+If it is something small and you have a question regarding a feature of the plugin, you can inform our [Discord](https://discord.gg/RNhtzvsBGP) page.
+If your issue concerns a bug or faulty feature, then please let us know via our [Support form](https://github.com/CraZyRc/WhackaMole/issues/new/choose).
