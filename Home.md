@@ -12,12 +12,7 @@ Here we will explain how to use the plugin, what each command does, permissions,
 * [Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-grid)
 * [Creating a game](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-game)
 * [Editing the game](https://github.com/CraZyRc/WhackaMole/wiki/Editing-a-game)
-* Commands:
-  * Create
-  * Settings
-  * Buy
-  * Positions
-  * Reload
-  * Remove
-  * Top
+* Extras
+* Commands
+
 
