@@ -32,12 +32,12 @@ if the difficulty-scale is 10%, the mole speed will become 10% quicker. will spa
 * `moleskin`: the skin for the mole, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
 * `jackpotskin`: the skin for the jackpot mole, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
 * `cooldown`: the cooldown the player will have after playing a game before being able to play the game again. (written in strings, so `"HH:mm:ss").
-* `music` : the sound the player will hear when starting a game (Minecraft music only, add your own music with resource packs).
+* `music` : the sound the player will hear when starting a game (Minecraft music only, add your music with resource packs).
 
 ***
 
-*= when on the website and you have found the head skin you want to use, use the value here:
+*= when on the website and you have found the head skin you want to use, use the value "Minecraft URL":
 
-![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/dfbd483c-9e53-4759-8251-2faa5d2055e5).
+![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/17792cf7-cc4f-400a-9f70-b34461c508c8).
 
-when using it in the command you'll have to write this in strings (so: `/wam settings whackaGame moleskin "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTUyZTU2MDI4OWNlM2JlZTBjYzIzNDQ0MjdhMjc2MWE0OGQ3ODM5ZTgyZGM1MDYxNzM5NzQ4NWM0ZGEwY2I1MCJ9fX0="`)
+when using it in the command you'll have to write this in strings (so: `/wam settings whackaGame moleskin "572c1040fd40e4e83a5be50edcb1cd037c9c66b9d0c9171e7080a02d3f4cfbf"`)
