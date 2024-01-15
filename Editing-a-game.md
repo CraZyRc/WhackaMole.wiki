@@ -40,4 +40,4 @@ if the difficulty-scale is 10%, the mole speed will become 10% quicker. will spa
 
 ![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/17792cf7-cc4f-400a-9f70-b34461c508c8).
 
-when using it in the command you'll have to write this in strings (so: `/wam settings whackaGame moleskin "572c1040fd40e4e83a5be50edcb1cd037c9c66b9d0c9171e7080a02d3f4cfbf"`)
+when using it in the command you'll have to write this in strings (so: `/wam settings whackaGame moleskin 572c1040fd40e4e83a5be50edcb1cd037c9c66b9d0c9171e7080a02d3f4cfbf`)
