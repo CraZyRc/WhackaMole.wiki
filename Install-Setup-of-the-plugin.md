@@ -80,6 +80,8 @@ The settings are stored in SQLite but can also be generated into a file.
 Now why would it be handy to have the settings as a file? 
 You can change settings in-game with the `/WAM settings` command, but let's say you need to change 5 settings at the same time. Then it is annoying to execute 5 separate commands for this. That's why you can have the settings also in the file. So you can edit the file, then simply reload the plugin (/WAM reload) and all the changed settings in the file will be loaded into the game.
 
+`Enabled Worlds`: A server can contain multiple worlds, like for example: the overworld, the nether and the end. but with the use of other plugins, you can also have other worlds. This option allows you to decide in which worlds the plugin will work. By default, this is empty and all the worlds are enabled. If you only want one or two worlds to be active, then write them down underneath each other. WARNING: world names are case-sensitive.
+
 `HitSound`: the sound that should be played when you hit a mole, to see which sounds you can use check [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) website.
 
 `MissedSound`: the sound that should be played when you miss a mole, to see which sounds you can use check [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) website.
@@ -119,6 +121,8 @@ Setting     | Command          | Explaination
 `Remove`    | `/WAM remove`    | Allows a player to remove games
 `Positions` | `/WAM positions` | Allows a player to set three different kinds of positions:<br>1. the high score hologram<br>2. the teleport location for when a game is already active<br>3. the streak hologram<br>(these are better explained in the commands page of this wiki).
 `Top`       | `/WAM top`       | Allows a player to see the top scores of a game per category
+`Start`     | `/WAM start`     | Allows a player to force start a game when a player is on the grid
+`Stop`      | `/WAM stop`      | Allows a player to force stop an ongoing game
 
 _**NOTE**: whenever you use permission, make sure to add "Wam." in the front of it (e.g. the name for the Buy command is "Buy", then the permission to give the player is "Wam.Buy")._
 
