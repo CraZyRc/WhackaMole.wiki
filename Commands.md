@@ -37,6 +37,17 @@ Usage:
 
 This command allows the player to buy reset tickets that can be used to remove the cooldown from a game. When executed once, a message will pop up in chat telling the player the price of the ticket and asking the player to confirm buying a ticket. More info can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras#reset-tickets) page.
 
+## Start
+Usage:
+`/wam start {gamename}`
+
+This command can force-start a game, whether the player on top has a cooldown or not (NOTE: this also removes the cooldown from the player)
+
+## Stop
+Usage:
+`/wam stop {gamename}`
+
+This command can be used to force shut down an ongoing game. This won't work if the game is not currently active. The player will be payed his/her current score and because this isn't a game-over, the player won't receive the cooldown.
 
 ## top
 Usage:
@@ -54,6 +65,6 @@ Usage:
 This command, when executed has three possibilities due to the last parameter.
 If the last parameter is `highscore`, the command will teleport the high score hologram to the players' current position.
 If the last parameter is `streak`, the command will create a streak hologram at the players' current location.
-If the last parameter is `teleport`, the command will set the teleportation location for players who try and enter an ongoing game.
+If the last parameter is `teleport`, the command will set the teleportation location for players who try to enter an ongoing game.
 
 More info about these parameters can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras#highscores-hologram) page.
