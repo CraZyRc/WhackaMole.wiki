@@ -34,7 +34,7 @@ if the difficulty-scale is 10%, the mole speed will become 10% quicker. will spa
 * `jackpotskin`: the skin for the jackpot mole, this is presented in the URL-link value from the [minecraft-heads](https://minecraft-heads.com/) website*.
 * `cooldown`: the cooldown the player will have after playing a game before being able to play the game again. (written in strings, so `"HH:mm:ss").
 * `music`: the sound the player will hear when starting a game (Minecraft music only, add your music with resource packs).
-* `toggle=scoreboard`: whether or not you want the top score hologram to be displayed, by default yes.
+* `toggle=scoreboard`: whether or not you want the top score hologram to be displayed, by default true.
 
 ***
 
