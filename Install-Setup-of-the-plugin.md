@@ -27,7 +27,7 @@ The config file is set up in different sections which we will explain section by
 ### Notes
 Here you will find two variables. one you can change and one you should never touch.
 
-`Config Version: 1.5`: this is the current version of the config file, please leave this be since we only change this when we make a changement to the config file. When we change something in the config file you will receive a message in your console saying your config file is out of date and you that should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
+`Config Version: 1.8`: this is the current version of the config file, please leave this be since we only change this when we make a change to the config file. When we change something in the config file you will receive a message in your console saying your config file is out of date and that you should update it (copying your current settings, deleting the file, restarting your server to create the newest version, and then changing the old settings back to your previous settings.
 
 
 `Language: en_US`: This is the language selector. this doesn't influence the config file, but it will influence every other message in the plugin, including the game save files. Right now you can choose between 'en_US' (English), 'nl_NL' (Dutch), and 'fr_FR' (French). if you speak another language and you wish to translate the plugin to your language then please let us know! 
@@ -44,7 +44,11 @@ In case you don't know how to use JSON format, [here is a tutorial](https://mine
 `Actionbar Message`: This is the message displayed on the action bar (the message bar floating above the experience bar) when you're playing a game.
 by default, this "WhackaMole your score is:" and _will_ display your current score, so keep that in mind when replacing this message.
 
-`Hammer item`: WhackaMole is played by using a so-called "Hammer". By default, this is a golden_axe, but you are able to change this into any Minecraft item from Minecraft version 1.19.2.
+`Hammer item`: WhackaMole is played by using a so-called "Hammer". By default, this is a golden_axe, but you're able to change this into any Minecraft item from Minecraft version 1.19.2.
+
+`Hammer customModelData`: To add more customizability to your hammer. This option can work with your resource pack to provide a different texture to the hammer. [More info about customModelData here](https://github.com/Simplexity-Development/Custom_Model_Data_Guide)
+
+`Hammer itemDamage`: Similar to the customModelData. This field is to add a damage value to the hammer so you can add a custom texture with the use of resource packs
 
 `Hammer Name`: You can decide what the name is of the hammer item, this format supports hex colors and default Minecraft colors.
 
@@ -52,8 +56,8 @@ by default, this "WhackaMole your score is:" and _will_ display your current sco
 
 ***
 
-### The economy side
-This section is all about the financial situation of your server, what kind of bank system do you use, what is your currency, and how expensive are reset tickets?
+### The economic side
+This section is all about the financial situation of your server, what kind of bank system you use, what your currency is, and how expensive your reset tickets are.
 
 `Economy`: this is the first thing to look at when you open your config file. this decides whether you use a vanilla scoreboard value system or if you make use of an economy plugin. you can either write SCOREBOARD or VAULT. no other options are allowed :)
 - SCOREBOARD: this means you use a vanilla scoreboard system to keep track of the balance of players.
@@ -116,7 +120,7 @@ Setting     | Command          | Explaination
 ------------|------------------|----
 `Buy`       | `/WAM buy`       | Allows a player to buy reset tickets
 `Settings`  | `/WAM settings`  | Allows a player to see and change the settings of a game
-`Reload`    | `/WAM reload`    | Allows a player to reload the plugin (handy when you changed something in the config or in a game config file).
+`Reload`    | `/WAM reload`    | Allows a player to reload the plugin (handy when you change something in the config or a game config file).
 `Create`    | `/WAM create`    | Allows a player to create games
 `Remove`    | `/WAM remove`    | Allows a player to remove games
 `Positions` | `/WAM positions` | Allows a player to set three different kinds of positions:<br>1. the high score hologram<br>2. the teleport location for when a game is already active<br>3. the streak hologram<br>(these are better explained in the commands page of this wiki).
