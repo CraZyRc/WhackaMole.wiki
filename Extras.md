@@ -10,14 +10,16 @@ the game keeps track of who has the highest score on the following points:
 * `Score` - who has the highest score in total in a game
 * `Streak` - who has hit the most moles in a row in a game
 
-Each scoreboard will display the top 10 players with the score and with the date of acquirement.
+Each scoreboard will display the top 10 players with the score and the date of acquirement.
 
 ## Highscores hologram
 When creating a game, a hologram will spawn above the position where you create the game.
 ![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/7a27cdba-7196-4964-a610-fafe6b871951)
 
-This hologram will update automatically and will display the high score holder for each of the three scoreboards.
+This hologram will update automatically and will display the high scoreholder for each of the three scoreboards.
 This hologram can be moved with the command `/wam positions {gamename} highscore`. The hologram will then be teleported to the location where you are currently standing.
+
+This hologram can be toggled with the command `/wam settings {gamename} toggle-scoreboard {true/false}`.
 
 
 ## Streak hologram
