@@ -15,7 +15,7 @@ By default, the blocks you can use are:
 
 ## Grid sizes
 How big you want your terrain to be is up to you. But out of safety, we added a limit you can edit in the Config.
-By default, the limit is 25. This means a grid consisting of 25 blocks in total (not 25 horizontal and 25 vertical, 25 total).
+By default, the limit is 25. This means a grid of 25 blocks (not 25 horizontal and 25 vertical, 25 total).
 The minimum size of a grid is two. You can't create a game if it's only one block.
 
 ![2023-08-01_12 38 33](https://github.com/CraZyRc/WhackaMole/assets/79481250/0b0682fe-cba1-4582-9f7a-eae147a34508)
