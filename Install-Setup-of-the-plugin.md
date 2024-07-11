@@ -132,6 +132,15 @@ _**NOTE**: whenever you use permission, make sure to add "Wam." in the front of 
 
 ***
 
+## Language Files
+In the WhackaMole folder you can find a folder called `locales`.
+
+In this folder you find all the languages currently supported by the plugin and in these files you can edit any message to your liking.
+
+The only important note, is that you can move around parameters (e.g. `{score}` or `{Parameter}`) in the same message, but not add or delete parameters. These are hardcoded into the messages and are replaced by other values.
+
+***
+
 Welcome to the end of this page.
 If you read this then it means you now know the config file by heart! Congratulations!
 Now that you know how the Config file works and have it all set up. It is time to dive into the next step: game creation!
