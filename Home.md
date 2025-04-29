@@ -1,4 +1,4 @@
-![](https://www.spigotmc.org/attachments/premium-transparent-png.738147/)
+[Premium transparent](https://user-images.githubusercontent.com/79481250/203549518-343a2559-d9a3-4f76-a760-dab4db9805cb.png)
 ***
 
 # Welcome to the WhackaMole Wiki!
