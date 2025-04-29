@@ -40,7 +40,7 @@ Here you will find two variables. one you can change and one you should never to
 This section is all about the financial situation of your server, what kind of bank system you use, what your currency is, and how expensive your reset tickets are.
 
 `Economy`: this is the first thing to look at when you open your config file. this decides whether you use a vanilla scoreboard value system or if you make use of an economy plugin. you can either write SCOREBOARD or VAULT. no other options are allowed :)
-- SCOREBOARD: this means you use a vanilla scoreboard system to keep track of the balance of players (Don't know how to use this? Click [here]() for a tutorial.
+- SCOREBOARD: this means you use a vanilla scoreboard system to keep track of the balance of players (Don't know how to use this? Click [here](https://github.com/CraZyRc/WhackaMole/wiki/V3-setting-up-a-Scoreboard-System) for a tutorial.
 - VAULT: this means you make use of an economy plugin. there are multiple options for economy plugins, make sure your economy plugin uses Vault. Otherwise, the economy plugin won't be compatible with WhackaMole. 
 Not sure whether your economy plugin is compatible? [Here](https://www.spigotmc.org/resources/vault.34315/) is a list of plugins that use Vault.
 
