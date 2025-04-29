@@ -7,7 +7,7 @@ Here we will explain how to use the plugin, what each command does, permissions,
 
 ## Versions
 * [Upgrading from V1.8 to V2.0.0](https://github.com/CraZyRc/WhackaMole/wiki/Updating-from-v1.8-to-v2.0.0)
-* [V2.0.0 - V2.5.0](https://github.com/CraZyRc/WhackaMole/wiki/)
+* [V2.0.0 - V2.5.0](https://github.com/CraZyRc/WhackaMole/wiki/V2.0.0‐V2.5.0)
 * [V3.0.0]()
 
 
