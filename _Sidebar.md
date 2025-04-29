@@ -1,8 +1,6 @@
 ## Index
 * [Home](https://github.com/CraZyRc/WhackaMole/wiki)
-* [Install/Setup of the plugin](https://github.com/CraZyRc/WhackaMole/wiki/Install-Setup-of-the-plugin)
-* [Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-grid)
-* [Creating a game](https://github.com/CraZyRc/WhackaMole/wiki/Creating-a-game)
-* [Editing the game](https://github.com/CraZyRc/WhackaMole/wiki/Editing-a-game)
-* [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras)
-* [Commands](https://github.com/CraZyRc/WhackaMole/wiki/Commands)
+* [Upgrading from V1.8 to V2.0.0](https://github.com/CraZyRc/WhackaMole/wiki/Updating-from-v1.8-to-v2.0.0)
+* [V2.00-V2.5.0](https://github.com/CraZyRc/WhackaMole/wiki/V2.0.0‐V2.5.0)
+* [Upgrading from V2.5.0 to V3.0.0]()
+* [V3.0.0]()
