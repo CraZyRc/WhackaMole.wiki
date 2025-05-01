@@ -22,4 +22,4 @@ The minimum size of a grid is two. You can't create a game if it's only one bloc
 
 ![2023-08-01_12 38 33](https://github.com/CraZyRc/WhackaMole/assets/79481250/0b0682fe-cba1-4582-9f7a-eae147a34508)
 
-[<- Install/Setup of the plugin](https://github.com/CraZyRc/WhackaMole/wiki/V3-Install-Setup-of-the-plugin) | [Creating a game ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-game)
+[<- Install/Setup of the Plugin](https://github.com/CraZyRc/WhackaMole/wiki/V3-Install-Setup-of-the-plugin) | [Creating a Game ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-game)
