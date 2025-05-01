@@ -21,5 +21,5 @@ When the game has successfully been created you'll receive a message and you'll 
 
 That's all there is to create a game. once you've created your game you can edit all the settings and details regarding the game.
 
-[<- Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-grid) | [Editing the game ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Editing-the-game)
+[<- Creating a grid](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-grid) | [Editing the Game ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Editing-the-Game)
 
