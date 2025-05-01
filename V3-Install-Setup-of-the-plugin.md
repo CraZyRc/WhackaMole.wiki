@@ -146,4 +146,4 @@ Welcome to the end of this page.
 If you read this then it means you now know the config file by heart! Congratulations!
 Now that you know how the Config file works and have it all set up. It is time to dive into the next step: game creation!
 
-[<- Home](https://github.com/CraZyRc/WhackaMole/wiki) | [Creating a grid ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-grid)
+[<- Home](https://github.com/CraZyRc/WhackaMole/wiki/V3.0.0) | [Creating a grid ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Creating-a-grid)
