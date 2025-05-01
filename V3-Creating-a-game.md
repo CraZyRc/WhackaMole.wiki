@@ -6,6 +6,7 @@ The `{gamename}` is the name of your game, you can name it whatever you want. Fo
 
 
 When entering the command you'll see a few options pull up. these are example names, you don't have to use these but you sure can use them :)
+
 ![image](https://github.com/user-attachments/assets/b58668d2-1514-427b-bf53-65b8f82ce91e)
 
 
