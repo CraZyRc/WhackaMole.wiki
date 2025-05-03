@@ -20,7 +20,7 @@ The `DisplayAnimation` toggles whether you want the player to receive the animat
 There are 7 RewardTypes:
 - `Animation`: Spawns a customizable image made out of particles in front of the player.
   - Settings:
-    * `Animation`: refering to which Animation file will be displayed (these files are stored in the `animations` folder (A Full explanation on Animation Files can be found [Here]()
+    * `Animation`: refering to which Animation file will be displayed (these files are stored in the `animations` folder. More on this on the next page.
     * `Duration`: How long the Animation will de displayed, this is in seconds (_**NOTE**: the longer you display the Animation, the more lag it produces_)
 - `Item`: Gives the player an Item
   - Settings:
