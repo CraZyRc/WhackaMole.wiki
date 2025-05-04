@@ -5,7 +5,8 @@ You can give players special rewards like enchanted items, a higher cash price, 
 ## How does this work?
 
 In the WhackaMole folder, you will find a file that's called `rewards.yml`. In this file you can set up your rewards system, Here's an example of how a reward looks:
-![image](https://github.com/user-attachments/assets/4eea2bde-c145-45dd-aac8-723b9e2d2d5d)
+![image](https://github.com/user-attachments/assets/8e0616d0-f788-49af-8c7e-bcb6ec10de00)
+
 
 Each reward can be configurated to only work with certain games and after hitting a certain points threshold. Then the actual Rewards are made out of RewardTypes with each their own Settings
 
