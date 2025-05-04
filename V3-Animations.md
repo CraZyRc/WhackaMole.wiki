@@ -48,7 +48,7 @@ particle    minecraft:dust  1 0.65 0      0.3       ~-0.0529651 ~0.6532368 ~0 0 
 
 Now we don't need each part for the plugin, most things like the `Command`, `Particle` and `Force Visible` aren't important because these are the same for each particle.
 
-Therefor, you can delete these factors, leaving you with:
+Therefore, you can delete these factors, leaving you with:
 ```yaml
 1 1 1 0.3 ~-0.6133333 ~0.7733333 ~0 0 0 0 0 1 
 1 1 1 0.3 ~0.6133333 ~0.7733333 ~0 0 0 0 0 1
