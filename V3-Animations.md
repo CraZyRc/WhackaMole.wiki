@@ -43,10 +43,10 @@ _* These 6 particle commands do not actually spawn a star, these are mere exampl
 But what does each part of the command mean?
 ```
 particle    minecraft:dust  1 0.65 0      0.3       ~-0.0529651 ~0.6532368 ~0 0 0 0     0         1         force @a
-<Command>   <Particle>      <color>     <Scale>                <delta>               <speed>   <count>   <force visible>
+<Command>   <Particle>      <Color>     <Scale>                <Delta>               <Speed>   <Count>   <Force Visible>
 ```
 
-Now we don't need each part for the plugin, most things like the command name, which particle to spawn and the force visibility aren't important because these are the same for each particle.
+Now we don't need each part for the plugin, most things like the `Command`, `Particle` and `Force Visible` aren't important because these are the same for each particle.
 
 Therefor, you can delete these factors, leaving you with:
 ```yaml
