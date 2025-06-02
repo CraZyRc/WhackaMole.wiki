@@ -4,6 +4,8 @@ A lot of servers wish to be as survival friendly as possible and not install a p
 
 But how does this work?
 
+***
+
 ## Creating the scoreboard
 To make use of the scoreboard system we need to create a scoreboard objective. this can be done via the `/scoreboard objective` command. Firstly choose a name for your currency, for example: `MineCoins`
 
@@ -27,6 +29,8 @@ Make sure to set this to your new scoreboard objective (the objective name, not 
 `Scoreboard Objective: MineCoins`
 
 And that's it! Your scoreboard system has now been set up.
+
+***
 
 ## Display your currency!
 
