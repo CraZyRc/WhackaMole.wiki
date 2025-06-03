@@ -11,8 +11,8 @@ the game keeps track of who has the highest score on the following points:
 Each scoreboard will display the top 10 players with the score and the date of acquirement.
 
 ## Highscores hologram
+![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/7a27cdba-7196-4964-a610-fafe6b871951)\
 When creating a game, a hologram will spawn above the position where you create the game.
-![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/7a27cdba-7196-4964-a610-fafe6b871951)
 
 This hologram will update automatically and will display the high scoreholder for each of the three scoreboards.
 This hologram can be moved with the command `/wam positions {gamename} highscore`. The hologram will then be teleported to the location where you are currently standing.
@@ -20,6 +20,7 @@ This hologram can be moved with the command `/wam positions {gamename} highscore
 This hologram can be toggled with the `settings set` command: `/wam settings set {gamename} toggle-scoreboard {true/false}`.
 
 ## Scoreboard Holograms
+![image](https://github.com/user-attachments/assets/689f480e-75a9-4135-b2b6-c3ac7c3f7531)\
 By using the command `/wam holo create {gameName} {holoID} {Type} {Size}` you can create a holographic scoreboard playing the top players of each category.
 
 `{gameName}` is for the game you wish to display.\ 
@@ -33,12 +34,11 @@ These holograms have a few extra commands for functionality.\
 `/wam holo remove {gameName} {holoID}` lets you delete the hologram.\
 `/wam holo teleport {gameName} {holoID}` lets you teleport the hologram to your current location.
 
-![image](https://github.com/user-attachments/assets/689f480e-75a9-4135-b2b6-c3ac7c3f7531)
-
 
 ## Streak hologram
+![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/24a51513-5ab2-4bf9-a123-a21f8538e34a)\
 By using the command `/wam settings positions {gamename} streak`, you can insert a streak hologram. counting up when a player begins having a streak of mole hits
-![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/24a51513-5ab2-4bf9-a123-a21f8538e34a)
+
 
 This hologram will count up as long as the player is having a hit streak, other players will be able to see this hologram as well.
 If you wish to change the place of the hologram simply redo the command `/wam settings positions {gameName} streak` and the hologram will move to the location where you are standing.\
@@ -54,13 +54,17 @@ Execute this command at the place you want players to be teleported to. Then whe
 
 
 ## Reset Tickets
+![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/06660bf5-53a7-42d0-938f-5979d17efd19)\
 Don't you just hate it when you end a game and you want to play again you have to wait for the cooldown to end? Well no more!
 when entering the command `/wam buy` _twice_, you buy a reset ticket.
 
 Stand on top of the game field you wish to play and right-click the ticket. The ticket will remove your cooldown so you can play again!
 The reason you have to enter `/wam buy` twice is to confirm that you want to spend money to get the reset ticket, and after entering the command one time you will receive a message telling you the price and asking to confirm the purchase.
 
-![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/06660bf5-53a7-42d0-938f-5979d17efd19)
-
 
 The price of a ticket can be changed in the [Config](https://github.com/CraZyRc/WhackaMole/wiki/Install-Setup-of-the-plugin)
+
+***
+
+These are currently all the extras in the game. Feel free to explore all the capabilities of a game, you can d more then you might think.
+[<- Animations](https://github.com/CraZyRc/WhackaMole/wiki/V3-Animations) | [Commands ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Commands)
