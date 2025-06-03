@@ -67,4 +67,6 @@ The price of a ticket can be changed in the [Config](https://github.com/CraZyRc/
 ***
 
 These are currently all the extras in the game. Feel free to explore all the capabilities of a game, you can d more then you might think.
+
+
 [<- Animations](https://github.com/CraZyRc/WhackaMole/wiki/V3-Animations) | [Commands ->](https://github.com/CraZyRc/WhackaMole/wiki/V3-Commands)
