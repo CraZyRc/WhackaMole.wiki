@@ -17,10 +17,10 @@ When creating a game, a hologram will spawn above the position where you create 
 This hologram will update automatically and will display the high scoreholder for each of the three scoreboards.
 This hologram can be moved with the command `/wam positions {gamename} highscore`. The hologram will then be teleported to the location where you are currently standing.
 
-This hologram can be toggled with the command `/wam settings {gamename} toggle-scoreboard {true/false}`.
+This hologram can be toggled with the `settings set` command: `/wam settings set {gamename} toggle-scoreboard {true/false}`.
 
 ## Scoreboard Holograms
-By using the command `/wam settings holo create {gameName} {holoID} {Type} {Size}` you can create a holographic scoreboard playing the top players of each category.
+By using the command `/wam holo create {gameName} {holoID} {Type} {Size}` you can create a holographic scoreboard playing the top players of each category.
 
 `{gameName}` is for the game you wish to display.\ 
 `{holoID}` is ka numerical value you must assign to the hologram, so you can edit the hologram later.\
@@ -28,10 +28,10 @@ By using the command `/wam settings holo create {gameName} {holoID} {Type} {Size
 `{Size}` is how many rows you wish to display of topscores.\
 
 These holograms have a few extra commands for functionality.\
-`/wam settings holo select {gameName} {holoID}` allows you to select the hologram and tells you where it is located.\
-`/wam settings holo toggle {gameName}` toggles the visibility for all the hologram holoIDs.\
-`/wam settings holo remove {gameName} {holoID}` lets you delete the hologram.\
-`/wam settings holo teleport {gameName} {holoID}` lets you teleport the hologram to your current location.
+`/wam holo select {gameName} {holoID}` allows you to select the hologram and tells you where it is located.\
+`/wam holo toggle {gameName}` toggles the visibility for all the hologram holoIDs.\
+`/wam holo remove {gameName} {holoID}` lets you delete the hologram.\
+`/wam holo teleport {gameName} {holoID}` lets you teleport the hologram to your current location.
 
 ![image](https://github.com/user-attachments/assets/689f480e-75a9-4135-b2b6-c3ac7c3f7531)
 
