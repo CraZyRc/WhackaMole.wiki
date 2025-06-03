@@ -37,11 +37,11 @@ These holograms have a few extra commands for functionality.\
 
 
 ## Streak hologram
-By using the command `/wam positions {gamename} streak`, you can insert a streak hologram. counting up when a player begins having a streak of mole hits
+By using the command `/wam settings positions {gamename} streak`, you can insert a streak hologram. counting up when a player begins having a streak of mole hits
 ![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/24a51513-5ab2-4bf9-a123-a21f8538e34a)
 
 This hologram will count up as long as the player is having a hit streak, other players will be able to see this hologram as well.
-If you wish to change the place of the hologram simply redo the command `/wam positions {gameName} streak` and the hologram will move to the location where you are standing.\
+If you wish to change the place of the hologram simply redo the command `/wam settings positions {gameName} streak` and the hologram will move to the location where you are standing.\
 (**NOTE:**_A streak hologram cannot be deleted. meaning that when you've created one with the command, you won't be able to remove the hologram_)
 
 
@@ -49,7 +49,7 @@ If you wish to change the place of the hologram simply redo the command `/wam po
 By default, when a player is playing a game, other players won't be able to walk on top of the grid. The way this is done is that when a second player tries to walk on top of an ongoing game, he will be pushed back in the direction the player came from.
 
 Now sometimes this can result in a player being frozen (e.g. when a player falls on top of a game without horizontal motion). Therefore we added a command that lets you set the location where players that try to walk on top of a game will be teleported too.
-`/wam positions {gamename} teleport`.
+`/wam settings positions {gamename} teleport`.
 Execute this command at the place you want players to be teleported to. Then whenever a player tries to walk on top of an ongoing game, that player will be teleported to the set location.
 
 
