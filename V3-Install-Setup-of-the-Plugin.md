@@ -121,11 +121,11 @@ Setting Commands                | -                           | -
 `wam.settings.set`              | `/wam settings set`         | Allows the user to set the settings of a game
 `wam.settings.positions`        | `/wam settings positions`   | Allows the user to set the position for different commands
 Hologram Commands               | -                           | -
-`wam.settings.holo.*`           | `/wam settings holo`        | Gives the user full access to the Holo commands
-`wam.settings.holo.create`      | `/wam settings holo create` | Allows the user to create a hologram
-`wam.settings.holo.remove`      | `/wam settings holo remove` | Allows the user to remove a hologram
-`wam.settings.holo.select`      | `/wam settings holo select` | Allows the user to select a hologram
-`wam.settings.holo.toggle`      | `/wam settings holo toggle` | Allows the user to toggle the ID visibility of all its holograms
+`wam.holo.*`                    | `/wam holo`                 | Gives the user full access to the Holo commands
+`wam.holo.create`               | `/wam holo create`          | Allows the user to create a hologram
+`wam.holo.remove`               | `/wam holo remove`          | Allows the user to remove a hologram
+`wam.holo.select`               | `/wam holo select`          | Allows the user to select a hologram
+`wam.holo.toggle`               | `/wam holo toggle`          | Allows the user to toggle the ID visibility of all its holograms
 
 _**NOTE**: whenever you use permission, make sure to add "wam." in the front of it (e.g. the name for the Buy command is "Buy", then the permission to give the player is "wam.Buy")._
 
