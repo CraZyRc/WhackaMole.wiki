@@ -103,8 +103,8 @@ This part is divided into three sections.
 
 `Commands`: These permissions allow the usage of commands.
 
-Permission Node                 | Command                     | Explaination
---------------------------------|-----------------------------|----
+Permission Node                 | Command                     | Explanation
+--------------------------------|-----------------------------|---- 
 `wam.buy`                       | `/wam buy`                  | Allows a player to buy reset tickets
 `wam.reload`                    | `/wam reload`               | Allows a player to reload the plugin
 Game Commands                   | -                           | -
