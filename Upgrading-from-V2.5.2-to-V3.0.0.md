@@ -13,6 +13,8 @@ As far as our testing goes, V3.0.0 should be stable. That being said, V3.0.0 is 
 
 Better yet, Before updating. save your game settings somewhere on your pc and delete all your current games. Games should still work after updating. but they are annoying to remove (especially the holograms) when they break. so Better Safe then Sorry.
 
+***
+
 Enjoy the new Version! If you find any bugs, then please let us know by creating a [Ticket](https://github.com/CraZyRc/WhackaMole/issues/new/choose) so we can solve the problems.
 
 If you do Enjoy the new Version, then make sure to let us know by writing a review on our [Spigot page](https://www.spigotmc.org/resources/whack-a-mole.106405/) and share your creations on our [Discord](https://discord.gg/RNhtzvsBGP)
