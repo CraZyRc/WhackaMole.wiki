@@ -11,7 +11,8 @@ As of V3.0.0, Game files are now redundant. Why change a file and restart the se
 ## Backing up your saves
 As far as our testing goes, V3.0.0 should be stable. That being said, V3.0.0 is a massive update with loads of features being changes (even if you don't experience those changes in-game). So always be smart and backup your games.
 
-Better yet, Before updating. save your game settings somewhere on your pc and delete all your current games. Games should still work after updating. but they are annoying to remove (especially the holograms) when they break. so Better Safe then Sorry.
+Better yet, Before updating. save your game settings somewhere on your pc and delete all your current games. Games should still work after updating. but they are annoying to remove (especially the holograms) when they break.\
+Better Safe then Sorry.
 
 ***
 
