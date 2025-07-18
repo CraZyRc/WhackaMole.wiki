@@ -5,18 +5,21 @@ You can give players special rewards like enchanted items, a higher cash price, 
 ## How does this work?
 
 In the WhackaMole folder, you will find a file that's called `rewards.yml`. In this file you can set up your rewards system, Here's an example of how a reward looks:
-![image](https://github.com/user-attachments/assets/8e0616d0-f788-49af-8c7e-bcb6ec10de00)
+
+<img width="1159" height="1226" alt="image" src="https://github.com/user-attachments/assets/0510107e-b491-4f4d-b7bb-3867dbe50857" />
+
 
 
 Each reward can be configurated to only work with certain games and after hitting a certain points threshold. Then the actual Rewards are made out of RewardTypes with each their own Settings
 
 ## RewardTypes
-Each RewardType has their own Settings, but all of them share two settings, the `RewardChance` and `DisplayAnimation` Setting.
-The `RewardChance` Setting shows how big the chance of getting this reward is.
+Each RewardType has their own Settings, but all of them share four settings, the `Enabled`, `Threshold`, `RewardChance` and `UseInteract` Setting.\
+The `Enabled` Settings enables/disables the reward. when disabled, the player won't be able to receive this reward type.\
+The `Threshold` Setting dictates how many moles the player MUST hit before being able to receive this reward.\
+The `RewardChance` Setting shows how big the chance of getting this reward is after hitting the minimum Threshold.\
 For example: `RewardChance: 100` has a 100% chance of getting the reward. (A Setting of 100% ensures the player will always receive this reward.)
-A `RewardChance: 50` has a 50% chance of giving out the reward.
-
-The `DisplayAnimation` toggles whether you want the player to receive the animation before receiving the reward (when False, players will instantly get the reward without animation display).
+A `RewardChance: 50` has a 50% chance of giving out the reward.\
+The `UseInteract` toggles whether you want the player to receive the animation before receiving the reward (when False, players will instantly get the reward without animation display).
 
 There are 7 RewardTypes:
 - `Animation`: Spawns a customizable image made out of particles in front of the player.
