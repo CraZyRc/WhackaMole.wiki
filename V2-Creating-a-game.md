@@ -17,5 +17,5 @@ When the game has successfully been created you'll receive a message and you'll 
 * Mole heads will spawn in the _opposite_ direction of where you are looking. so if you look south, mole heads will be facing north (this can later be changed with the settings).
 * The scoreboard hologram will spawn where you are standing when creating the game. so if you want the scoreboard to be in the middle of the grid then stand in the middle when creating a game (this can be changed as well with the settings).
 
-That's all there is to create a game. once you've created your game you can edit all the settings and details regarding the game (see the page [Editing the game](https://github.com/CraZyRc/WhackaMole/wiki/Editing-a-game)).
+That's all there is to create a game. once you've created your game you can edit all the settings and details regarding the game (see the page [Editing the game](https://github.com/CraZyRc/WhackaMole/wiki/V2-Editing-a-game)).
 
