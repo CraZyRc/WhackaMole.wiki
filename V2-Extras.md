@@ -49,4 +49,4 @@ The reason you have to enter `/wam buy` twice is to confirm that you want to spe
 ![image](https://github.com/CraZyRc/WhackaMole/assets/79481250/06660bf5-53a7-42d0-938f-5979d17efd19)
 
 
-The price of a ticket can be changed in the [Config](https://github.com/CraZyRc/WhackaMole/wiki/Install-Setup-of-the-plugin)
+The price of a ticket can be changed in the [Config](https://github.com/CraZyRc/WhackaMole/wiki/V2-Install-Setup-of-the-plugin)
