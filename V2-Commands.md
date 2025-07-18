@@ -67,4 +67,4 @@ If the last parameter is `highscore`, the command will teleport the high score h
 If the last parameter is `streak`, the command will create a streak hologram at the players' current location.
 If the last parameter is `teleport`, the command will set the teleportation location for players who try to enter an ongoing game.
 
-More info about these parameters can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras#highscores-hologram) page.
+More info about these parameters can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/V2-Extras#highscores-hologram) page.
