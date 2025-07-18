@@ -15,7 +15,7 @@ This command can give you a summary of the current settings of a game (when used
 
 Alternatively, this command can also be used to edit a setting (when used with the `[setting]` and `[value]` parameters).
 
-A deeper explanation of what each setting means can be found on the [Editing a game](https://github.com/CraZyRc/WhackaMole/wiki/Editing-a-game#settings-explanation) page
+A deeper explanation of what each setting means can be found on the [Editing a game](https://github.com/CraZyRc/WhackaMole/wiki/V2-Editing-a-game#settings-explanation) page
 
 
 ## Reload
@@ -35,7 +35,7 @@ This command allows you to delete a game. When executed, a message will pop up i
 Usage:
 `/wam buy`
 
-This command allows the player to buy reset tickets that can be used to remove the cooldown from a game. When executed once, a message will pop up in chat telling the player the price of the ticket and asking the player to confirm buying a ticket. More info can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras#reset-tickets) page.
+This command allows the player to buy reset tickets that can be used to remove the cooldown from a game. When executed once, a message will pop up in chat telling the player the price of the ticket and asking the player to confirm buying a ticket. More info can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/V2-Extras#reset-tickets) page.
 
 ## Start
 Usage:
@@ -55,7 +55,7 @@ Usage:
 
 This command, when executed will show the player the top 10 scoreboard for that specific game.
 There are three different scoreboards so when executing the command, for the last parameter the player can choose between `moles`, `score`, or `streak`.
-More info about each scoreboard can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/Extras#scoreboards) page.
+More info about each scoreboard can be found on the [Extras](https://github.com/CraZyRc/WhackaMole/wiki/V2-Extras#scoreboards) page.
 
 
 ## positions
